@@ -1,0 +1,54 @@
+# nx
+.nx/installation
+.nx/cache
+.nx/workspace-data
+
+.nuxt
+
+# nodejs
+node_modules/
+
+# era-test-node
+era_test_node.log
+anvil-zksync.log
+foundryup-zksync
+cache/
+zkout/
+
+package-lock.json
+
+.cache/
+
+tmp
+
+.firebase
+
+# e2e tests
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+.output
+
+.DS_Store
+
+dist
+
+# Rust
+debug/
+target/
+Cargo.lock
+
+# Swift
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+.build/
+out/
+
+final-script_presale_1.sh
