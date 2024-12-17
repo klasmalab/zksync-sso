@@ -1,0 +1,4 @@
+[submodule "packages/contracts"]
+	path = packages/contracts
+	url = https://github.com/matter-labs/zksync-sso-clave-contracts.git
+	branch = main
