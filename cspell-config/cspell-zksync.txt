@@ -1,0 +1,8 @@
+!MatterLabs
+!zkSync
+!ZkSync
+// zkSync-related words
+sepolia
+Zeek
+zksync
+ZKsync
