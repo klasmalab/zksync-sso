@@ -1,0 +1,39 @@
+alice
+clsx
+COSEALG
+COSEKTY
+ctap
+lintstagedrc
+nuxt
+Nuxt
+nuxtjs
+testid
+vueuse
+dockerized
+ethereum
+foundryup
+
+// examples/bank-demo
+ctap
+Aave
+aave
+jdoe
+wght
+topup
+OBAGNSGT
+OXBB
+Usdc
+usdc
+
+// examples/nft-quest
+Fren
+fren
+nfts
+
+// examples/demo-app
+zkout
+cancun
+EVMLA
+
+// paymasters
+zyfi
